@@ -8,15 +8,15 @@ Aplikasi ini digunakan untuk membantu pengguna dalam mengelola tugas kelompok, m
 
 ## 👥 Anggota Kelompok
 
-| Nama                  | Tugas                         |
-| --------------------- | ----------------------------- |
-| Riefky Latief Rosyadi | Struktur Data dan Input Tugas |
-| Raihan Dharma Putra A | Status dan Monitoring Progres |
-| Muhammad Haykal       | Tampilan dan Manipulasi Data  |
+| Nama                  | NRP        | Tugas                         |
+| --------------------- |------------| ----------------------------- |
+| Riefky Latief Rosyadi | 3225600101 | Struktur Data dan Input Tugas |
+| Raihan Dharma Putra A | 3225600108 | Status dan Monitoring Progres |
+| Muhammad Haykal       | 3225600107 | Tampilan dan Manipulasi Data  |
 
 ---
 
-## itur Utama
+## Fitur Utama
 
 ### ✅ Tambah Data Tugas
 
